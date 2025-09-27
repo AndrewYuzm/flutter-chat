@@ -48,3 +48,10 @@ create trigger on_auth_user_created
     for each row
     execute function handle_new_user();
 ```
+
+## Running the Flutter app
+
+Supply your Supabase anon key at build time (the URL is preconfigured in code):
+
+```bash
+flutter run --dart-define=SUPABASE_KEY=your-anon-key

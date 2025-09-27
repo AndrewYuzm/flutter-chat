@@ -1,15 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:my_chat_app/utils/constants.dart';
+import 'package:my_chat_app/utils/environment.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:my_chat_app/pages/splash_page.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
+  validateSupabaseConfig();
   await Supabase.initialize(
-    // TODO: Replace credentials with your own
-    url: 'SUPABASE_URL',
-    anonKey: 'SUPABASE_ANON_KEY',
+    url: supabaseUrl,
+    anonKey: supabaseAnonKey,
   );
   runApp(const MyApp());
 }

@@ -1,0 +1,16 @@
+#!/bin/bash
+
+echo "🔑 Getting Supabase API Keys..."
+echo "Please visit: https://supabase.com/dashboard/project/gefenhjgnjpqeymresxk/settings/api"
+echo ""
+echo "Your Project URL is: https://gefenhjgnjpqeymresxk.supabase.co"
+echo ""
+echo "Copy the 'anon' public key and update the Flutter app:"
+echo ""
+echo "Method 1: Update in code:"
+echo "  Edit lib/utils/environment.dart"
+echo ""
+echo "Method 2: Use environment variables:"
+echo "  flutter run --dart-define=SUPABASE_KEY=your_actual_key_here"
+echo ""
+echo "Current key in code: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdlZmVuaGpnbnBqcWV5bXJlc3hrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3MjczMjQ4NTAsImV4cCI6MjA0MjkwMDg1MH0.8bJ3Yz5dX7z6J2v7W9g8h7n6m5p4q3r2w1e9c6b4a2"
